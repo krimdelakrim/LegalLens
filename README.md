@@ -1,0 +1,2 @@
+# LegalLens
+legal reasoning software
